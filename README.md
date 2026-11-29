@@ -5,6 +5,7 @@ Servidor concurrente TCP en C que permite consultar, en tiempo real, la puntuaci
 ## Equipo
 - Nombre: Vividor Lovers
 - Integrantes: Jorge Daniel Vidaurreta Alvarez, Grasiel Aguilar Morejon, Cesar Yunior Martin Perez
+- Nota: 5
 
 ## Estructura del proyecto
 
